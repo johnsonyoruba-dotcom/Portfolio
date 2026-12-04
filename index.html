@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yoruba N. Johnson - Linux Systems Administrator Portfolio">
+  <title>Yoruba N. Johnson | Linux Systems Administrator</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #111827;
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #263449;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      color: #38bdf8;
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      padding: 110px 8% 100px;
+      background: linear-gradient(135deg, #111827, #172554);
+    }
+
+    .hero .tag {
+      color: #38bdf8;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.8rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      margin: 15px 0;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+
+    .hero h2 {
+      color: #38bdf8;
+      font-size: clamp(1.2rem, 3vw, 1.8rem);
+      font-weight: 500;
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: #cbd5e1;
+      margin-top: 22px;
+      font-size: 1.05rem;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 25px;
+      background: #0284c7;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .button:hover {
+      background: #0369a1;
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .section-description {
+      color: #94a3b8;
+      margin-bottom: 35px;
+    }
+
+    #about p {
+      max-width: 850px;
+      color: #cbd5e1;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+    }
+
+    .skill {
+      background: #172033;
+      border: 1px solid #263449;
+      padding: 17px;
+      border-radius: 8px;
+      color: #e2e8f0;
+      transition: 0.2s;
+    }
+
+    .skill:hover {
+      border-color: #38bdf8;
+      transform: translateY(-3px);
+    }
+
+    .skill span {
+      color: #38bdf8;
+      margin-right: 8px;
+    }
+
+    #projects {
+      background: #111827;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .project-card {
+      background: #172033;
+      border: 1px solid #263449;
+      padding: 28px;
+      border-radius: 10px;
+      transition: 0.2s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      border-color: #38bdf8;
+    }
+
+    .project-number {
+      color: #38bdf8;
+      font-size: 0.85rem;
+      font-weight: bold;
+    }
+
+    .project-card h3 {
+      color: white;
+      margin: 12px 0;
+      font-size: 1.3rem;
+    }
+
+    .project-card p {
+      color: #94a3b8;
+      font-size: 0.95rem;
+    }
+
+    .project-tech {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    .project-tech span {
+      background: #24344e;
+      color: #7dd3fc;
+      padding: 5px 10px;
+      border-radius: 4px;
+      font-size: 0.8rem;
+    }
+
+    #contact {
+      text-align: center;
+    }
+
+    #contact p {
+      color: #94a3b8;
+      margin-top: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #080e19;
+      color: #64748b;
+      border-top: 1px solid #263449;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+      }
+
+      nav a {
+        margin: 0 8px;
+        font-size: 0.85rem;
+      }
+
+      .hero {
+        padding: 75px 7%;
+      }
+
+      section {
+        padding: 55px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">YJ. Portfolio</div>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="tag">CyberTex Network Engineer Program</div>
+
+      <h1>Yoruba N. Johnson</h1>
+
+      <h2>Linux Systems Administrator in Training</h2>
+
+      <p>
+        Building hands-on experience in Linux administration, networking,
+        virtualization, cloud technologies, and system security.
+        Passionate about learning how technology works behind the scenes
+        and developing reliable, secure IT infrastructure.
+      </p>
+
+      <a href="#projects" class="button">Explore My Projects</a>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+
+      <p>
+        I am an aspiring Linux Systems Administrator currently training
+        at CyberTex Institute of Technology in the Network Engineer Program.
+        My training has provided hands-on experience with Linux environments,
+        Windows Server, networking, cloud computing, cybersecurity, and
+        virtualization.
+        <br><br>
+        Through coursework, labs, and independent projects, I am developing
+        practical skills in managing Linux systems, troubleshooting technical
+        issues, configuring services, managing user permissions, and
+        maintaining secure computing environments. My goal is to continue
+        growing as an IT professional and build a career in systems
+        administration and infrastructure support.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Technical Skills</h2>
+
+      <p class="section-description">
+        Technologies and concepts explored through my CyberTex training
+        and hands-on labs.
+      </p>
+
+      <div class="skills-grid">
+        <div class="skill"><span>▸</span>Linux Administration</div>
+        <div class="skill"><span>▸</span>Bash & Shell Scripting</div>
+        <div class="skill"><span>▸</span>systemd & Services</div>
+        <div class="skill"><span>▸</span>File Permissions (chmod)</div>
+        <div class="skill"><span>▸</span>Users & Groups</div>
+        <div class="skill"><span>▸</span>Linux Firewalls</div>
+        <div class="skill"><span>▸</span>Storage Management</div>
+        <div class="skill"><span>▸</span>Linux Networking</div>
+        <div class="skill"><span>▸</span>SSH & Remote Access</div>
+        <div class="skill"><span>▸</span>APT & DNF Package Management</div>
+        <div class="skill"><span>▸</span>Cron & Task Scheduling</div>
+        <div class="skill"><span>▸</span>Git & Version Control</div>
+        <div class="skill"><span>▸</span>Proxmox Virtualization</div>
+        <div class="skill"><span>▸</span>Windows Server 2022</div>
+        <div class="skill"><span>▸</span>Active Directory</div>
+        <div class="skill"><span>▸</span>Linux Troubleshooting</div>
+        <div class="skill"><span>▸</span>Cloud Fundamentals</div>
+        <div class="skill"><span>▸</span>Cybersecurity Fundamentals</div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">My Projects</h2>
+
+      <p class="section-description">
+        Practical projects demonstrating my developing technical skills.
+      </p>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-number">PROJECT 01</div>
+
+          <h3>Personal Portfolio Website</h3>
+
+          <p>
+            Designed and developed a personal portfolio to showcase my
+            technical training, Linux administration skills, and IT projects.
+            Built using HTML and CSS with a responsive dark-themed layout.
+          </p>
+
+          <div class="project-tech">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>Responsive Design</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">PROJECT 02</div>
+
+          <h3>Automated Linux Backup Script</h3>
+
+          <p>
+            Developing a Bash backup solution designed to automate file
+            backups and schedule recurring tasks using cron. The project
+            focuses on scripting, file management, scheduling, and
+            reliable backup practices.
+          </p>
+
+          <div class="project-tech">
+            <span>Linux</span>
+            <span>Bash</span>
+            <span>Cron</span>
+            <span>Automation</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">PROJECT 03</div>
+
+          <h3>Self-Hosted AI Server</h3>
+
+          <p>
+            Planned infrastructure project using Rocky Linux to explore
+            self-hosted AI services. Focus areas include Linux server
+            configuration, networking, service management, security,
+            and virtualization.
+          </p>
+
+          <div class="project-tech">
+            <span>Rocky Linux</span>
+            <span>AI Infrastructure</span>
+            <span>Networking</span>
+            <span>Server Administration</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Let's Connect</h2>
+
+      <p>
+        Always learning, building, and growing in the world of IT.
+        I'm looking forward to connecting with other technology
+        professionals and exploring new opportunities.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Yoruba N. Johnson | Linux Systems Administrator in Training</p>
+    <p>Built with HTML & CSS | CyberTex Learning Journey</p>
+  </footer>
+
+</body>
+</html>
